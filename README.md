@@ -67,8 +67,8 @@ También hay extras mensuales, campañas, contenido, SEO local, tienda online y 
 
 ## Proyectos
 
-- [Sitio de Digital Caos](https://mchavezvillalba732-svg.github.io/) — web estática con los precios generados desde una base JSON.
-- [Demos publicadas](https://mchavezvillalba732-svg.github.io/#demos) — Lume Atelier y Taller Norte.
+- [Sitio de Digital Caos](https://caosdigitalsoporte-cmd.github.io/) — web estática con los precios generados desde una base JSON.
+- [Demos publicadas](https://caosdigitalsoporte-cmd.github.io/#demos) — Lume Atelier y Taller Norte.
 
 ## Cómo está hecha nuestra web
 
@@ -76,7 +76,7 @@ HTML, CSS y JavaScript estáticos; precios en `data/precios.json` y build con No
 
 ## Contacto
 
-- **Web:** digitalcaos.com.py (en configuración)
+- **Web:** [caosdigitalsoporte-cmd.github.io](https://caosdigitalsoporte-cmd.github.io/) · digitalcaos.com.py (en configuración)
 - **Email:** [caosdigital.soporte@gmail.com](mailto:caosdigital.soporte@gmail.com)
 - **WhatsApp:** [+595 987 870 785](https://wa.me/595987870785)
 - **Instagram:** [@digitalcaos](https://instagram.com/digitalcaos)
