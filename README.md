@@ -68,7 +68,7 @@ También hay extras mensuales, campañas, contenido, SEO local, tienda online y 
 ## Proyectos
 
 - [Sitio de Digital Caos](https://caosdigitalsoporte-cmd.github.io/) — web estática con los precios generados desde una base JSON.
-- [Demos publicadas](https://caosdigitalsoporte-cmd.github.io/#demos) — Lume Atelier y Taller Norte.
+- [Demos publicadas](https://caosdigitalsoporte-cmd.github.io/#demos) — Lume Atelier, Taller Norte y Voltia Electrónica.
 
 ## Cómo está hecha nuestra web
 
